@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Ecommerce Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+
+        <h1>🛒 CodeAlpha Store</h1>
+
+        <div>
+
+            <input
+            type="text"
+            id="search"
+            placeholder="Search Product">
+            <button onclick="toggleDarkMode()">
+    🌙 Dark Mode
+</button>
+            <button onclick="window.location.href='login.html'">
+                Login
+            </button>
+
+            <button onclick="viewCart()">
+                Cart (<span id="cartCount">0</span>)
+            </button>
+
+        </div>
+
+    </nav>
+     <div class="categories">
+
+<button onclick="filterProducts('all')">All</button>
+
+<button onclick="filterProducts('Laptop')">Laptops</button>
+
+<button onclick="filterProducts('Phone')">Mobiles</button>
+
+<button onclick="filterProducts('Headphones')">Accessories</button>
+
+<button onclick="filterProducts('Smart Watch')">Watches</button>
+
+</div>
+
+    <div
+    class="products"
+    id="products">
+
+    </div>
+
+    <div
+    id="cartModal"
+    class="cart-modal">
+
+        <h2>Your Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <h3>
+            Total ₹
+            <span id="totalPrice">0</span>
+        </h3>
+
+        <button onclick="placeOrder()">
+            Place Order
+        </button>
+
+        <button onclick="closeCart()">
+            Close
+        </button>
+
+    </div>
+
+    <footer>
+        <h3>CodeAlpha Ecommerce Store</h3>
+        <p>Developed by Bhavya Sri Chilukuri</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
